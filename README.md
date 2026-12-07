@@ -1,3 +1,4 @@
+
 # 1.Design-implement-and-simulation-of-Inverting-noninverting-and-Differential-amplifier
 
 **AIM:**
@@ -76,33 +77,59 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1280" height="711" alt="6397b029-5d07-46b9-9554-cb148dda89d5" src="https://github.com/user-attachments/assets/7650e329-1b6b-4169-8a72-171c9b89e35e" />
 
 
   **MODEL GRAPH:**
+<img width="1280" height="717" alt="94510385-b6ea-43e4-8bce-4966d259505e" src="https://github.com/user-attachments/assets/d5c0898e-61eb-4a19-b5e4-50a67e9f4bf1" />
 
 
   **TABULATION:**
- 
+  <img width="1280" height="507" alt="32cb388d-facf-4206-b212-716cf15315a4" src="https://github.com/user-attachments/assets/25bb05c7-3bfa-4184-9046-f5f253b3432b" />
+
+ **GRAPH:**
+ <img width="960" height="1280" alt="51a6064c-1874-44ce-befb-cd83fd0697cc" src="https://github.com/user-attachments/assets/b6a25026-e661-4dec-a8a9-41370b34e98c" />
+<img width="987" height="1280" alt="8a9698e3-8d9f-4165-aa43-abb7164ab4f5" src="https://github.com/user-attachments/assets/d7d21873-2f58-4c4a-91b0-63cb21d828b9" />
+
 
 **MODEL CALCULATION:**
+<img width="1280" height="868" alt="bd0d3983-4ce1-4d33-848c-fe783130c9a2" src="https://github.com/user-attachments/assets/f55042ec-4dfd-4316-b414-0f7e33d6a70e" />
+
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1280" height="954" alt="5a90a2a7-9f07-4d8f-ade4-948fb3f0d1c1" src="https://github.com/user-attachments/assets/d8e43f72-407e-443f-94e1-433fdebed54b" />
 
 
   **MODEL GRAPH:**
+<img width="1280" height="588" alt="f1a6c65e-1c73-4314-820e-7b344be39247" src="https://github.com/user-attachments/assets/cc8229eb-8a92-4cb7-a913-f7852efbd157" />
 
 
   **TABULATION:**
+  <img width="1280" height="527" alt="fccd67aa-93ec-4600-9b40-84b1a375b7b2" src="https://github.com/user-attachments/assets/eeb183b8-186e-4684-ad70-9d11f269c122" />
+
+**GRAPH:**
+<img width="333" height="427" alt="Screenshot 2026-12-07 090711" src="https://github.com/user-attachments/assets/a6833998-f33f-4b79-a0cd-463780e2de0b" />
+<img width="960" height="1280" alt="db55bd57-219e-462b-b995-6ed94387b227" src="https://github.com/user-attachments/assets/822ec6e9-ff85-479b-96f5-ef5dd2fb0180" />
+
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1280" height="888" alt="d4493c32-7fe0-4589-b68e-c5222daa1fb1" src="https://github.com/user-attachments/assets/462f03a0-df10-479e-856a-a5289a5f38e7" />
 
 
   **MODEL GRAPH:**
+<img width="1280" height="708" alt="479f2aa2-283b-4f0d-876b-b5d2accb1711" src="https://github.com/user-attachments/assets/f050c459-fd0d-4390-b2be-c9e32c563303" />
 
 
   **TABULATION:**
+  <img width="1097" height="515" alt="26dfc882-0b32-482a-9f8b-2e09fa44ce6c" src="https://github.com/user-attachments/assets/ffac972f-5be4-4a50-bd48-4ccf832fcc35" />
+
+  **GRAPH:**
+  <img width="308" height="377" alt="Screenshot 2026-12-07 090637" src="https://github.com/user-attachments/assets/456e3a3e-efe8-493c-9428-9d7484d87a07" />
+<img width="960" height="1280" alt="e439c4eb-5188-497c-999d-7e5014455caa" src="https://github.com/user-attachments/assets/78466587-5a8b-42b0-9f44-ffbb847c46b6" />
+
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
